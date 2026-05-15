@@ -6,14 +6,23 @@ This repository contains a lightweight Express.js server used to serve static fr
 
 🚀 Features
 Track eco-friendly activities and CO₂ savings
+
 Gamified sustainability experience
+
 Responsive frontend interface
+
 REST API integration
+
 Real-time activity management
+
 ⚙️ Tech Stack
+
 Frontend: HTML5, CSS3, JavaScript, Tailwind CSS
+
 Backend: Node.js, Express.js
+
 APIs: REST APIs
+
 🛠️ Setup Instructions
 
 Install dependencies:
